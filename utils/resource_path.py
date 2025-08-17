@@ -1,4 +1,4 @@
-# ✅ utils/resource_path.py
+#  utils/resource_path.py
 import sys
 import os
 
